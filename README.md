@@ -16,8 +16,7 @@
 
 **[Watch the interactive 3D presentation](https://ilm-presentation.vercel.app)**: the alert's journey through the system, told by the four engineers who built it.
 
-<!-- Add a screenshot or GIF here, e.g.:
-![Overview dashboard](docs/screenshots/overview.png) -->
+![Tour of the app: overview dashboard, incidents, incident timeline, team on-call, delivery log and integrations](docs/screenshots/overview.gif)
 
 ---
 
