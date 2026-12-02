@@ -14,6 +14,8 @@
 
 [Features](#features) · [Engineering highlights](#engineering-highlights) · [Architecture](#architecture) · [Quick start](#quick-start) · [Team](#team)
 
+**[Watch the interactive 3D presentation](https://ilm-presentation.vercel.app)**: the alert's journey through the system, told by the four engineers who built it.
+
 <!-- Add a screenshot or GIF here, e.g.:
 ![Overview dashboard](docs/screenshots/overview.png) -->
 
